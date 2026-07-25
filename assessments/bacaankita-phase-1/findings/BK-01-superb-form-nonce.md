@@ -3,7 +3,6 @@ tags:
   - finding
   - low
   - superbaddons
-  - wordpress
 id: BK-01
 severity: Low
 status: confirmed
@@ -12,8 +11,7 @@ target: bacaankita.com
 
 # BK-01 — Superb Form Nonce Disclosure
 
-**Parent:** [[Bacaankita Pentest Phase 1]]  
-**Canvas:** [[Bacaankita Pentest Phase 1.canvas]]
+**Parent:** [Bacaankita Phase 1](../README.md)
 
 ## Summary
 

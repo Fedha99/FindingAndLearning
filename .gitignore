@@ -1,0 +1,21 @@
+# Obsidian (local only — jangan commit ke GitHub)
+.obsidian/
+
+# Trash
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / raw dumps
+*.env
+*credentials*
+*cookie*
+end.json
+**/wp-json-raw*.json
+
+# Editor
+*.swp
+*~

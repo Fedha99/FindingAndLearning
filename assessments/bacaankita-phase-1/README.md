@@ -3,19 +3,23 @@ tags:
   - pentest
   - wordpress
   - bacaankita
-  - mindmap
-  - finding
+  - phase-1
 date: 2026-07-25
-status: phase-1-draft
-severity_confirmed: low
+status: draft
 ---
 
-# Bacaankita.com — Pentest Phase 1
+# Bacaankita — Phase 1 (Anonymous REST)
 
-> Mindmap visual: [[Bacaankita Pentest Phase 1.canvas]]  
-> Laporan penuh: juga ada di `labs/tools/laporan-pentest-bacaankita-draft.md`
+| | |
+|--|--|
+| **Target** | `bacaankita.com` |
+| **Stack** | WordPress · OpenResty · LiteSpeed · Imunify360 · shared hosting |
+| **Hasil** | **1 Low** · 0 Critical/High/Medium |
+| **Laporan** | [docs/assessments/bacaankita-phase1.md](../../docs/assessments/bacaankita-phase1.md) |
+| **Mindmap** | [mindmap.canvas](mindmap.canvas) |
+| **Finding** | [BK-01](findings/BK-01-superb-form-nonce.md) |
 
-## Mermaid Mindmap
+## Mermaid mindmap
 
 ```mermaid
 mindmap
@@ -37,7 +41,6 @@ mindmap
         AMP
         wp-abilities
         MCP
-        PVC
     Findings
       BK-01 Low
         GET form/nonce
@@ -53,20 +56,11 @@ mindmap
       Submissions 401
     Phase 2
       Subscriber BAC
-      Rank Math backup/export
+      Rank Math export/import
       batch/v1
       abilities /run
-      PVC single-shot
 ```
 
-## Finding
+## Verdict
 
-- [[BK-01 Superb Form Nonce]]
-
-## Quick links
-
-| Area | Note |
-|------|------|
-| Verdict | Postur anon kuat — 1 Low, 0 High/Critical |
-| RoE | No DoS / memcorrupt / brute / tenant blast |
-| Next | Authenticated low-priv BAC |
+Postur anonymous **kuat**. Tidak ada BAC/XSS/SSRF confirmed. Residual: uji low-priv (Phase 2).
